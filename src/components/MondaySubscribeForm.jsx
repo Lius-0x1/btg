@@ -4,6 +4,7 @@
 import { useState } from "react";
 
 export default function MondaySubscribeForm() {
+  const [firstName, setFirstName] = useState("");
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [status, setStatus] = useState("idle");
@@ -26,7 +27,11 @@ export default function MondaySubscribeForm() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ email, consent }),
+        body: JSON.stringify({
+          firstName: firstName.trim(),
+          email,
+          consent,
+        }),
       });
 
       const data = await response.json();
@@ -37,6 +42,7 @@ export default function MondaySubscribeForm() {
 
       setStatus("success");
       setMessage(data.message);
+      setFirstName("");
       setEmail("");
       setConsent(false);
     } catch (error) {
@@ -47,6 +53,19 @@ export default function MondaySubscribeForm() {
 
   return (
     <form className="monday-form" onSubmit={handleSubmit}>
+      <div className="monday-form-field monday-form-name-field">
+        <input
+          type="text"
+          placeholder="Enter your first name"
+          value={firstName}
+          onChange={(event) => setFirstName(event.target.value)}
+          required
+          disabled={status === "loading"}
+          aria-label="First name"
+          autoComplete="given-name"
+        />
+      </div>
+
       <div className="monday-form-field">
         <input
           type="email"
@@ -56,6 +75,7 @@ export default function MondaySubscribeForm() {
           required
           disabled={status === "loading"}
           aria-label="Email address"
+          autoComplete="email"
         />
 
         <button type="submit" disabled={status === "loading"}>

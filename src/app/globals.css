@@ -3390,56 +3390,74 @@ html[data-theme="light"] .home-episode-card .ep-body { background:var(--card)!im
 
 /* FORM */
 
+/* ON A MONDAY — SUBSCRIPTION FORM */
+
 .monday-form {
   width: 100%;
+  max-width: 520px;
 }
 
 .monday-form-field {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  margin-bottom: 14px;
 }
 
+.monday-form-field input[type="text"],
 .monday-form-field input[type="email"] {
   width: 100%;
-  min-height: 58px;
-  padding: 0 17px;
+  min-height: 56px;
+  padding: 0 18px;
   border: 1px solid var(--border);
-  border-radius: 3px;
+  border-radius: 4px;
   outline: none;
   background: var(--card);
   color: var(--text);
   font-family: Arial, sans-serif;
   font-size: 15px;
-  transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.monday-form-field input[type="text"]::placeholder,
 .monday-form-field input[type="email"]::placeholder {
   color: var(--muted2);
   opacity: 1;
 }
 
+.monday-form-field input[type="text"]:focus,
 .monday-form-field input[type="email"]:focus {
   border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(220, 90, 35, 0.09);
 }
 
 .monday-form-field button {
   width: 100%;
-  min-height: 58px;
+  min-height: 52px;
   padding: 0 22px;
   border: 1px solid var(--orange);
-  border-radius: 3px;
+  border-radius: 4px;
   background: var(--orange);
   color: #fff;
   font-size: 14px;
   font-weight: 700;
+  letter-spacing: 0.3px;
   cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .monday-form-field button:hover:not(:disabled) {
   background: #c94a18;
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(201, 74, 24, 0.18);
+}
+
+.monday-form-field button:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: none;
 }
 
 .monday-form-field button:disabled {
@@ -3451,20 +3469,18 @@ html[data-theme="light"] .home-episode-card .ep-body { background:var(--card)!im
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  margin-top: 20px;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.6;
   color: var(--muted2);
-  font-size: 11px;
-  line-height: 1.7;
-  text-align: left;
 }
 
 .monday-consent input {
-  width: 15px;
-  height: 15px;
-  margin-top: 2px;
-  flex-shrink: 0;
+  margin-top: 3px;
   accent-color: var(--orange);
+  flex-shrink: 0;
 }
+
 
 .monday-form-message {
   margin-top: 16px;

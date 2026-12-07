@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 
 export async function POST(request) {
   try {
-    const { email, consent } = await request.json();
+    const { firstName, email, consent } = await request.json();
 
     // Require explicit consent
     if (consent !== true) {
@@ -20,7 +20,16 @@ export async function POST(request) {
       );
     }
 
+    if (!firstName || typeof firstName !== "string" || !firstName.trim()) {
+      return NextResponse.json(
+        { message: "Please enter your first name." },
+        { status: 400 }
+      );
+    }
+
     const normalizedEmail = email.trim().toLowerCase();
+    const normalizedFirstName = firstName.trim();
+
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!emailPattern.test(normalizedEmail)) {
@@ -50,6 +59,7 @@ export async function POST(request) {
         listIds: [2],
         updateEnabled: true,
         attributes: {
+          FIRSTNAME: normalizedFirstName,
           ON_A_MONDAY_CONSENT: true,
         },
       }),

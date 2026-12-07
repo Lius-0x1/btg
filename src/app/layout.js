@@ -41,7 +41,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behaviour="smooth">
       <body>
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-17XP58JYL0" strategy="afterInteractive" />
         <Script id="ga-init" strategy="afterInteractive">

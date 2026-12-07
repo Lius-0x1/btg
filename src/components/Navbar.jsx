@@ -31,6 +31,7 @@ export default function Navbar() {
   const links = [
     ["Episodes", "/episodes"],
     ["Stories", "/stories"],
+    ["On a Monday", "/on-a-monday"],
     ["Builders", "/builders"],
     ["Projects", "/projects"],
     ["About", "/about"],

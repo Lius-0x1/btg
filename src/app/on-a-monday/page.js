@@ -10,10 +10,6 @@ export default function OnAMondayPage() {
           ON A <span>MONDAY.</span>
         </h1>
 
-        <p className="monday-tagline">
-          A new week. A conversation worth having.
-        </p>
-
         <p className="monday-intro">
           Every Monday, we explore something that matters to
           students.

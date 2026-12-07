@@ -15,8 +15,7 @@ export default function OnAMondayPage() {
         </p>
 
         <p className="monday-intro">
-          Ideas, questions and honest conversations about the undergraduate
-          experience. Every Monday, we explore something that matters to
+          Every Monday, we explore something that matters to
           students.
         </p>
 

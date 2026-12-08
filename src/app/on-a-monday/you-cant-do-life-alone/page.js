@@ -1,4 +1,21 @@
 import MondayStoryFooter from "@/components/MondayStoryFooter";
+
+export const metadata = {
+  title: "You Can't Do Life Alone",
+  description:
+    "The first On a Monday edition explores friendship, relationships and the people who shape our journey.",
+  openGraph: {
+    title: "You Can't Do Life Alone",
+    description: "Friendship, relationships and the people who shape our journey.",
+    images: ["/api/og?title=You%20Can%27t%20Do%20Life%20Alone&category=ON%20A%20MONDAY%20%E2%80%94%2001"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/api/og?title=You%20Can%27t%20Do%20Life%20Alone&category=ON%20A%20MONDAY%20%E2%80%94%2001"],
+  },
+};
+
+
 export default function FirstMondayEdition() {
   return (
     <main className="monday-page">

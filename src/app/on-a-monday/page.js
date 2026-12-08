@@ -1,4 +1,21 @@
 import MondaySubscribeForm  from "@/components/MondaySubscribeForm";
+
+export const metadata = {
+  title: "On a Monday",
+  description:
+    "Every Monday, BTG explores conversations that matter to Nigerian undergraduates.",
+  openGraph: {
+    title: "On a Monday | Before They Graduate",
+    description: "Every Monday, we explore something that matters to students.",
+    images: ["/api/og?title=On%20a%20Monday&category=BTG%20EDITORIAL"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/api/og?title=On%20a%20Monday&category=BTG%20EDITORIAL"],
+  },
+};
+
+
 export default function OnAMondayPage() {
   return (
     <main className="monday-page">

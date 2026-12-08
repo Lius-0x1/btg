@@ -1,3 +1,18 @@
+export const metadata = {
+  title: "Edition 02 — Coming Soon",
+  description:
+    "The next conversation from On a Monday, the weekly BTG editorial publication.",
+  openGraph: {
+    title: "The Next Conversation Is Coming",
+    description: "The next On a Monday edition is coming soon.",
+    images: ["/api/og?title=The%20Next%20Conversation%20Is%20Coming&category=ON%20A%20MONDAY"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/api/og?title=The%20Next%20Conversation%20Is%20Coming&category=ON%20A%20MONDAY"],
+  },
+};
+
 
 export default function EditionTwoPage() {
   return (

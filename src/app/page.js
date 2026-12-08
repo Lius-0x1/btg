@@ -7,6 +7,32 @@ import HeroCarousel from "@/components/HeroCarousel";
 import stories from "@/data/stories";
 import ContributorBanner from "@/components/ContributorBanner";
 
+
+export const metadata = {
+  title: "Before They Graduate",
+  description:
+    "A living archive of Nigerian undergraduates: their stories, projects, research, setbacks and breakthroughs.",
+  openGraph: {
+    title: "Before They Graduate",
+    description:
+      "Stories, projects and journeys of Nigerian undergraduates.",
+    images: [
+      {
+        url: "/api/og?title=Before%20They%20Graduate&category=THE%20BTG%20ARCHIVE",
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [
+      "/api/og?title=Before%20They%20Graduate&category=THE%20BTG%20ARCHIVE",
+    ],
+  },
+};
+
+
 export default async function HomePage() {
   const fullEpisodes = await getFullEpisodes();
   const latestEpisode = fullEpisodes[0] || null;

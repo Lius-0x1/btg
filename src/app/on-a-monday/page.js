@@ -42,10 +42,10 @@ export default function OnAMondayPage() {
       </section>
       {/* Featured Edition */}
 <section className="monday-feature">
-  <div className="monday-feature-heading">
-    <p className="monday-kicker">LATEST CONVERSATION</p>
-    <span>01</span>
-  </div>
+    <div className="monday-feature-heading">
+      <p className="monday-kicker">LATEST CONVERSATION</p>
+      <span>02</span>
+    </div>
 
   <a
     href="/on-a-monday/you-cant-do-life-alone"
@@ -77,33 +77,61 @@ export default function OnAMondayPage() {
   </a>
 
 
-  <a
-    href="/on-a-monday/edition2"
-    className="monday-edition-card monday-edition-upcoming"
-  >
-    <div className="monday-edition-visual">
-      <span>ON A MONDAY</span>
-      <strong>02</strong>
-      <p>NEXT CONVERSATION</p>
-    </div>
+  
+<a
+  href="/on-a-monday/edition2"
+  className="monday-edition-card"
+>
+  <div className="monday-edition-visual">
+    <span>ON A MONDAY</span>
+    <strong>02</strong>
+    <p>GROWING UP & FAMILY</p>
+  </div>
 
-    <div className="monday-edition-content">
-      <p className="monday-article-category">
-        EDITION 02 · COMING SOON
-      </p>
+  <div className="monday-edition-content">
+    <p className="monday-article-category">
+      EDITION 02 · GROWING UP & FAMILY
+    </p>
 
-      <h2>The next conversation is coming.</h2>
+    <h2>When Did We Stop Telling Our Parents?</h2>
 
-      <p>
-        A new week brings a new perspective. We're preparing
-        the next edition, and we'd love you to be part of it.
-      </p>
+    <p>
+      A reflection on growing up, the things we keep to ourselves,
+      and the conversations we sometimes stop having with our parents.
+    </p>
 
-      <span className="monday-edition-link">
-        See what's coming <span>↗</span>
-      </span>
-    </div>
-  </a>
+    <span className="monday-edition-link">
+      Read the second edition <span>↗</span>
+    </span>
+  </div>
+</a>
+<a
+  href="/on-a-monday"
+  className="monday-edition-card monday-edition-upcoming"
+>
+  <div className="monday-edition-visual">
+    <span>ON A MONDAY</span>
+    <strong>03</strong>
+    <p>NEXT CONVERSATION</p>
+  </div>
+
+  <div className="monday-edition-content">
+    <p className="monday-article-category">
+      NEXT EDITION · COMING SOON
+    </p>
+
+    <h2>The next conversation is coming.</h2>
+
+    <p>
+      Every Monday brings a new perspective, a fresh idea
+      and another conversation worth having. Stay tuned.
+    </p>
+
+    <span className="monday-edition-link">
+      Explore On a Monday <span>↗</span>
+    </span>
+  </div>
+</a>
 
 </section>
 

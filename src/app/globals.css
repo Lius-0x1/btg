@@ -3965,3 +3965,99 @@ html[data-theme="light"] .home-episode-card .ep-body { background:var(--card)!im
     min-height: 210px;
   }
 }
+
+/* ON A MONDAY — EDITION 02 ARTICLE */
+
+.monday-article {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 55px 24px 80px;
+}
+
+.monday-article-header {
+  padding: 25px 0 42px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 38px;
+}
+
+.monday-article-header .monday-read-link {
+  display: inline-block;
+  margin-bottom: 38px;
+}
+
+.monday-article-number {
+  display: block;
+  margin: 25px 0 12px;
+  color: var(--orange);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.monday-article-header h1 {
+  max-width: 760px;
+  margin: 15px 0;
+  font-size: clamp(38px, 6vw, 66px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.monday-article-subtitle {
+  max-width: 620px;
+  color: var(--muted2);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.monday-article-author {
+  margin-top: 25px;
+  color: var(--muted2);
+  font-size: 13px;
+}
+
+.monday-article-body {
+  max-width: 690px;
+  margin: 0 auto;
+}
+
+.monday-article-body p {
+  margin: 0 0 23px;
+  font-size: 17px;
+  line-height: 1.95;
+  color: var(--text);
+}
+
+.monday-article-body .monday-article-closing {
+  margin-top: 40px;
+  font-weight: 700;
+}
+
+.monday-article-signature {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+}
+
+.monday-article-signature span {
+  color: var(--muted2);
+}
+
+@media (max-width: 600px) {
+  .monday-article {
+    padding: 35px 20px 60px;
+  }
+
+  .monday-article-header h1 {
+    letter-spacing: -1px;
+  }
+
+  .monday-article-body p {
+    font-size: 16px;
+    line-height: 1.85;
+  }
+}

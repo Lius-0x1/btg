@@ -1,4 +1,4 @@
-
+import React from "react";
 import MondayStoryFooter from "@/components/MondayStoryFooter";
 
 export const metadata = {
@@ -52,7 +52,7 @@ const paragraphs = [
   "But I’ve been wondering lately, just because I can get through something on my own, does that mean I have to?",
   "I remember a particular conversation I had with Similoluwa on Before They Graduate.",
   "She said something that has stayed with me. I’m paraphrasing now, but she spoke about how there are people who are willing to help you, and sometimes the only reason they haven’t is because they have absolutely no idea that you need help.",
-  "And when you think about it, it makes sense.",
+  "And when you think about it, it makes sense.",   
   "How is my mother supposed to know that something is bothering me when every time she calls, I tell her we’re just living life? ",
   "How is someone supposed to show up for you when, as far as they’re concerned, everything is going perfectly fine?",
   "But then again, I understand why we sometimes keep things to ourselves.",
@@ -118,9 +118,45 @@ export default function EditionTwoPage() {
         </header>
 
         <div className="monday-article-body">
-          {paragraphs.map((paragraph, index) => (
-            <p key={index}>{paragraph}</p>
-          ))}
+         
+    {paragraphs.map((paragraph, index) => (
+       <React.Fragment key={index}>
+    <p>{paragraph}</p>
+
+    {paragraph === "And when you think about it, it makes sense." && (
+      <div className="monday-episode-embed">
+        <div className="monday-episode-heading">
+          <p className="monday-kicker">FROM THE BTG ARCHIVE</p>
+          <h3>A conversation with Similoluwa</h3>
+          <p>
+            The conversation that inspired this reflection on accepting
+            help and allowing people to show up for us.
+          </p>
+        </div>
+
+        <div className="monday-episode-video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/PEIC6GcqwCo"
+            title="Before They Graduate — Similoluwa"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            loading="lazy"
+          />
+        </div>
+
+        <a
+          href="https://youtu.be/PEIC6GcqwCo"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="monday-episode-link"
+        >
+          Watch on YouTube ↗
+        </a>
+      </div>
+    )}
+  </React.Fragment>
+))}
+
 
           <p className="monday-article-closing">
             Have a beautiful week ahead. 

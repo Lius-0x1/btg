@@ -4061,3 +4061,61 @@ html[data-theme="light"] .home-episode-card .ep-body { background:var(--card)!im
     line-height: 1.85;
   }
 }
+
+/* ON A MONDAY — EMBEDDED BTG EPISODE */
+
+.monday-episode-embed {
+  margin: 42px 0;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface, transparent);
+}
+
+.monday-episode-heading {
+  margin-bottom: 20px;
+}
+
+.monday-episode-heading h3 {
+  margin: 8px 0;
+  font-size: 23px;
+  line-height: 1.3;
+}
+
+.monday-episode-heading > p:last-child {
+  color: var(--muted2);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.monday-episode-video {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #111;
+}
+
+.monday-episode-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.monday-episode-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--orange);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .monday-episode-embed {
+    padding: 16px;
+    margin: 32px 0;
+  }
+}

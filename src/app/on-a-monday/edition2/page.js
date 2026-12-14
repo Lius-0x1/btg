@@ -121,8 +121,37 @@ export default function EditionTwoPage() {
          
     {paragraphs.map((paragraph, index) => (
        <React.Fragment key={index}>
-    <p>{paragraph}</p>
-
+    {paragraph.startsWith("What’s one thing") &&
+    paragraph.includes("your parents without thinking twice") ? (
+      <p><strong>{paragraph}</strong></p>
+    ) : paragraph.startsWith("You can reply to this letter") ? (
+      <p>
+        You can{" "}
+        <a
+          className="monday-inline-link"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=beforetheygraduate%40gmail.com&su=Reply%20to%20When%20Did%20We%20Stop%20Telling%20Our%20Parents"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          reply 
+        </a>
+        {" "}to this letter. I’ll be reading.
+      </p>
+    ) : (
+    <p>
+      {paragraph ===
+      "I remember a particular conversation I had with Similoluwa on Before They Graduate." ? (
+        <>
+          I remember a particular conversation I had with Similoluwa on{" "}
+          <a href="https://www.youtube.com/watch?v=PEIC6GcqwCo&feature=youtu.be" className="monday-inline-link" target="_blank" rel="noopener noreferrer">
+            Before They Graduate
+          </a>.
+        </>
+      ) : (
+        paragraph
+      )}
+    </p>
+    )}
     {paragraph === "And when you think about it, it makes sense." && (
       <div className="monday-episode-embed">
         <div className="monday-episode-heading">
@@ -165,7 +194,7 @@ export default function EditionTwoPage() {
           <p>See you next Monday.</p>
 
           <div className="monday-article-signature">
-            <strong>Abdul-Sobur</strong>
+            <strong>Abdul-Sobur Ayinde</strong>
             <span>Before They Graduate.</span>
           </div>
         </div>

@@ -4028,6 +4028,20 @@ html[data-theme="light"] .home-episode-card .ep-body { background:var(--card)!im
   color: var(--text);
 }
 
+.monday-article-body .monday-inline-link {
+  color: #f2a65a;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.monday-article-body .monday-inline-link:hover,
+.monday-article-body .monday-inline-link:focus-visible {
+  color: #ffd08a;
+}
+
 .monday-article-body .monday-article-closing {
   margin-top: 40px;
   font-weight: 700;

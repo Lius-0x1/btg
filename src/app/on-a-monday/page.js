@@ -44,7 +44,7 @@ export default function OnAMondayPage() {
 <section className="monday-feature">
     <div className="monday-feature-heading">
       <p className="monday-kicker">LATEST CONVERSATION</p>
-      <span>02</span>
+      <span>03</span>
     </div>
 
   <a
@@ -106,18 +106,45 @@ export default function OnAMondayPage() {
   </div>
 </a>
 <a
+  href="/on-a-monday/edition3"
+  className="monday-edition-card"
+>
+  <div className="monday-edition-visual">
+    <span>ON A MONDAY</span>
+    <strong>03</strong>
+    <p>ANGER & EMOTIONAL INTELLIGENCE</p>
+  </div>
+
+  <div className="monday-edition-content">
+    <p className="monday-article-category">
+      EDITION 03 · ANGER & EMOTIONAL INTELLIGENCE
+    </p>
+
+    <h2>You Can Only Successfully Ragebait Me If I Am Broke.</h2>
+
+    <p>
+      A reflection on anger, emotional intelligence, and how we treat
+      the people around us.
+    </p>
+
+    <span className="monday-edition-link">
+      Read the third edition <span>↗</span>
+    </span>
+  </div>
+</a>
+<a
   href="/on-a-monday"
   className="monday-edition-card monday-edition-upcoming"
 >
   <div className="monday-edition-visual">
     <span>ON A MONDAY</span>
-    <strong>03</strong>
+    <strong>04</strong>
     <p>NEXT CONVERSATION</p>
   </div>
 
   <div className="monday-edition-content">
     <p className="monday-article-category">
-      NEXT EDITION · COMING SOON
+      EDITION 04 · COMING SOON
     </p>
 
     <h2>The next conversation is coming.</h2>

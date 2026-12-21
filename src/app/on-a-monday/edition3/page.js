@@ -99,8 +99,8 @@ export default function EditionThreePage() {
         <div className="monday-article-body">
           {paragraphs.map((paragraph, index) => (
             <p key={index}>
-              {paragraph.startsWith("Anyway, since I?ve already brought it up") ? (
-                <>Anyway, since I?ve already brought it up, you might as well check out our episodes <a className="monday-inline-link" href="/episodes">here</a>. Who knows? You might even find an episode where we talked about it and remind me.</>
+              {paragraph.startsWith("Anyway, since ") && paragraph.includes("already brought it up") ? (
+                <>Anyway, since I?ve already brought it up, you might as well check out our episodes <a className="monday-inline-link" href="https://www.youtube.com/@Beforetheygraduate/videos" target="_blank" rel="noopener noreferrer">here</a>. Who knows? You might even find an episode where we talked about it and remind me.</>
               ) : paragraph.startsWith("You can reply to this email") ? (
                 <>You can <a className="monday-inline-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=beforetheygraduate%40gmail.com&su=Reply%20to%20On%20a%20Monday%20Edition%2003" target="_blank" rel="noopener noreferrer">reply</a> to this email. I?d genuinely love to hear your story.</>
               ) : paragraph}
